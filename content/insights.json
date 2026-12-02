@@ -1,0 +1,165 @@
+{
+ "_note": "DEMO DATA: invented numbers for a portfolio demo.",
+ "meta": {
+  "samples": 400
+ },
+ "industry": {
+  "fashion": {
+   "n": 60,
+   "pains": [
+    [
+     "rto",
+     55
+    ],
+    [
+     "wismo",
+     40
+    ],
+    [
+     "returns",
+     35
+    ]
+   ]
+  },
+  "beauty": {
+   "n": 40,
+   "pains": [
+    [
+     "rto",
+     50
+    ],
+    [
+     "ndr",
+     40
+    ],
+    [
+     "cx",
+     25
+    ]
+   ]
+  },
+  "health": {
+   "n": 45,
+   "pains": [
+    [
+     "rto",
+     45
+    ],
+    [
+     "wismo",
+     35
+    ],
+    [
+     "speed",
+     25
+    ]
+   ]
+  },
+  "food": {
+   "n": 30,
+   "pains": [
+    [
+     "wismo",
+     45
+    ],
+    [
+     "cx",
+     30
+    ],
+    [
+     "speed",
+     25
+    ]
+   ]
+  },
+  "jewellery": {
+   "n": 25,
+   "pains": [
+    [
+     "returns",
+     50
+    ],
+    [
+     "integration",
+     35
+    ],
+    [
+     "ndr",
+     30
+    ]
+   ]
+  },
+  "electronics": {
+   "n": 20,
+   "pains": [
+    [
+     "speed",
+     40
+    ],
+    [
+     "integration",
+     35
+    ],
+    [
+     "cost",
+     25
+    ]
+   ]
+  },
+  "home": {
+   "n": 22,
+   "pains": [
+    [
+     "wismo",
+     40
+    ],
+    [
+     "returns",
+     35
+    ],
+    [
+     "cost",
+     25
+    ]
+   ]
+  },
+  "other": {
+   "n": 30,
+   "pains": [
+    [
+     "wismo",
+     35
+    ],
+    [
+     "cost",
+     30
+    ],
+    [
+     "speed",
+     25
+    ]
+   ]
+  }
+ },
+ "b2b": {
+  "n": 50,
+  "pains": [
+   [
+    "b2b_pod",
+    70
+   ],
+   [
+    "integration",
+    45
+   ],
+   [
+    "reconciliation",
+    40
+   ],
+   [
+    "wismo",
+    15
+   ]
+  ]
+ }
+}
